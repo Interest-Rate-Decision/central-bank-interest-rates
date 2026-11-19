@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-12T14:16:01.140Z",
+ "asOf": "2026-11-19T20:28:11.626Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
@@ -121,7 +121,7 @@
     "hold": 0.382,
     "cut": 0.002
    },
-   "following": null
+   "following": "2027-02-03T08:30:00.000Z"
   },
   {
    "bank": "norges",
@@ -141,7 +141,7 @@
     "hold": 0.613,
     "cut": 0.006
    },
-   "following": null
+   "following": "2027-01-21T09:00:00.000Z"
   },
   {
    "bank": "boe",
@@ -204,6 +204,26 @@
    "following": "2027-01-22T03:00:00.000Z"
   },
   {
+   "bank": "norges",
+   "name": "Norges Bank",
+   "short": "Norges Bank",
+   "rateName": "policy rate",
+   "range": false,
+   "t": "2027-01-21T09:00:00.000Z",
+   "tentative": false,
+   "pressConference": null,
+   "projections": false,
+   "rateBefore": 4.5,
+   "path": "/norges/january-2027/",
+   "page": "https://interestratedecision.com/norges/january-2027/",
+   "odds": {
+    "hike": 0.415,
+    "hold": 0.579,
+    "cut": 0.007
+   },
+   "following": "2027-03-18T09:00:00.000Z"
+  },
+  {
    "bank": "boj",
    "name": "Bank of Japan",
    "short": "BoJ",
@@ -262,6 +282,26 @@
     "cut": 0.008
    },
    "following": "2027-03-17T18:00:00.000Z"
+  },
+  {
+   "bank": "riksbank",
+   "name": "Sveriges Riksbank",
+   "short": "Riksbank",
+   "rateName": "policy rate",
+   "range": false,
+   "t": "2027-02-03T08:30:00.000Z",
+   "tentative": false,
+   "pressConference": "2027-02-03T10:00:00.000Z",
+   "projections": false,
+   "rateBefore": 2,
+   "path": "/riksbank/february-2027/",
+   "page": "https://interestratedecision.com/riksbank/february-2027/",
+   "odds": {
+    "hike": 0.438,
+    "hold": 0.557,
+    "cut": 0.005
+   },
+   "following": "2027-03-24T08:30:00.000Z"
   },
   {
    "bank": "boe",
