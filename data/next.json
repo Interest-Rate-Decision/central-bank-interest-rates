@@ -1,5 +1,5 @@
 {
- "asOf": "2026-11-20T12:45:17.736Z",
+ "asOf": "2026-12-03T06:34:31.045Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
@@ -77,9 +77,9 @@
    "path": "/fed/december-2026/",
    "page": "https://interestratedecision.com/fed/december-2026/",
    "odds": {
-    "hike": 0.372,
-    "hold": 0.621,
-    "cut": 0.007
+    "hike": 0.977,
+    "hold": 0.022,
+    "cut": 0.001
    },
    "following": "2027-01-27T19:00:00.000Z"
   },
@@ -277,9 +277,9 @@
    "path": "/fed/january-2027/",
    "page": "https://interestratedecision.com/fed/january-2027/",
    "odds": {
-    "hike": 0.413,
-    "hold": 0.578,
-    "cut": 0.008
+    "hike": 0.487,
+    "hold": 0.511,
+    "cut": 0.002
    },
    "following": "2027-03-17T18:00:00.000Z"
   },
