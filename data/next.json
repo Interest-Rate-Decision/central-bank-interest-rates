@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T06:24:07.748Z",
+ "asOf": "2026-12-04T20:19:01.946Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
@@ -57,8 +57,8 @@
    "path": "/boc/december-2026/",
    "page": "https://interestratedecision.com/boc/december-2026/",
    "odds": {
-    "hike": 0.606,
-    "hold": 0.393,
+    "hike": 0.974,
+    "hold": 0.025,
     "cut": 0.001
    },
    "following": "2027-01-27T14:45:00.000Z"
@@ -97,9 +97,9 @@
    "path": "/snb/december-2026/",
    "page": "https://interestratedecision.com/snb/december-2026/",
    "odds": {
-    "hike": 0.019,
-    "hold": 0.926,
-    "cut": 0.055
+    "hike": 0.018,
+    "hold": 0.963,
+    "cut": 0.019
    },
    "following": "2027-03-18T08:30:00.000Z"
   },
@@ -257,9 +257,9 @@
    "path": "/boc/january-2027/",
    "page": "https://interestratedecision.com/boc/january-2027/",
    "odds": {
-    "hike": 0.462,
-    "hold": 0.534,
-    "cut": 0.004
+    "hike": 0.596,
+    "hold": 0.402,
+    "cut": 0.002
    },
    "following": "2027-03-17T13:45:00.000Z"
   },
