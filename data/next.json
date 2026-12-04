@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-03T06:34:31.045Z",
+ "asOf": "2026-12-04T06:24:07.748Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
@@ -17,9 +17,9 @@
    "path": "/rba/december-2026/",
    "page": "https://interestratedecision.com/rba/december-2026/",
    "odds": {
-    "hike": 0.662,
-    "hold": 0.337,
-    "cut": 0.001
+    "hike": 0.02,
+    "hold": 0.934,
+    "cut": 0.046
    },
    "following": "2027-02-09T03:30:00.000Z"
   },
@@ -37,9 +37,9 @@
    "path": "/rbnz/december-2026/",
    "page": "https://interestratedecision.com/rbnz/december-2026/",
    "odds": {
-    "hike": 0.169,
-    "hold": 0.821,
-    "cut": 0.01
+    "hike": 0.919,
+    "hold": 0.08,
+    "cut": 0.001
    },
    "following": "2027-02-10T01:00:00.000Z"
   },
@@ -357,9 +357,9 @@
    "path": "/rba/february-2027/",
    "page": "https://interestratedecision.com/rba/february-2027/",
    "odds": {
-    "hike": 0.517,
-    "hold": 0.48,
-    "cut": 0.003
+    "hike": 0.23,
+    "hold": 0.747,
+    "cut": 0.023
    },
    "following": "2027-03-23T03:30:00.000Z"
   },
@@ -377,9 +377,9 @@
    "path": "/rbnz/february-2027/",
    "page": "https://interestratedecision.com/rbnz/february-2027/",
    "odds": {
-    "hike": 0.261,
-    "hold": 0.725,
-    "cut": 0.014
+    "hike": 0.679,
+    "hold": 0.319,
+    "cut": 0.002
    },
    "following": "2027-03-17T01:00:00.000Z"
   }
