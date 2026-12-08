@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-04T20:19:01.946Z",
+ "asOf": "2026-12-08T16:34:40.386Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "rates": [
@@ -60,7 +60,7 @@
    "rateName": "cash rate target",
    "rate": 4.85,
    "lastChange": "2026-11-03T03:30:00.000Z",
-   "nextDecision": "2026-12-08T03:30:00.000Z",
+   "nextDecision": "2027-02-09T03:30:00.000Z",
    "page": "https://interestratedecision.com/rba/",
    "history": "https://interestratedecision.com/rba/rate-history.csv"
   },
