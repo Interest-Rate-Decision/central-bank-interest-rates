@@ -1,28 +1,8 @@
 {
- "asOf": "2026-12-09T10:18:36.556Z",
+ "asOf": "2026-12-09T18:19:13.277Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
-  {
-   "bank": "boc",
-   "name": "Bank of Canada",
-   "short": "BoC",
-   "rateName": "overnight rate target",
-   "range": false,
-   "t": "2026-12-09T14:45:00.000Z",
-   "tentative": false,
-   "pressConference": "2026-12-09T15:30:00Z",
-   "projections": false,
-   "rateBefore": 2.5,
-   "path": "/boc/december-2026/",
-   "page": "https://interestratedecision.com/boc/december-2026/",
-   "odds": {
-    "hike": 0.974,
-    "hold": 0.025,
-    "cut": 0.001
-   },
-   "following": "2027-01-27T14:45:00.000Z"
-  },
   {
    "bank": "fed",
    "name": "Federal Reserve",
@@ -77,8 +57,8 @@
    "path": "/riksbank/december-2026/",
    "page": "https://interestratedecision.com/riksbank/december-2026/",
    "odds": {
-    "hike": 0.614,
-    "hold": 0.384,
+    "hike": 0.615,
+    "hold": 0.383,
     "cut": 0.002
    },
    "following": "2027-02-03T08:30:00.000Z"
@@ -117,8 +97,8 @@
    "path": "/boe/december-2026/",
    "page": "https://interestratedecision.com/boe/december-2026/",
    "odds": {
-    "hike": 0.719,
-    "hold": 0.28,
+    "hike": 0.72,
+    "hold": 0.279,
     "cut": 0.001
    },
    "following": "2027-02-04T12:00:00.000Z"
@@ -177,7 +157,7 @@
    "path": "/norges/january-2027/",
    "page": "https://interestratedecision.com/norges/january-2027/",
    "odds": {
-    "hike": 0.416,
+    "hike": 0.417,
     "hold": 0.577,
     "cut": 0.007
    },
@@ -197,8 +177,8 @@
    "path": "/boj/january-2027/",
    "page": "https://interestratedecision.com/boj/january-2027/",
    "odds": {
-    "hike": 0.279,
-    "hold": 0.711,
+    "hike": 0.28,
+    "hold": 0.71,
     "cut": 0.01
    },
    "following": "2027-03-18T03:00:00.000Z"
@@ -213,13 +193,13 @@
    "tentative": false,
    "pressConference": "2027-01-27T15:30:00Z",
    "projections": true,
-   "rateBefore": 2.5,
+   "rateBefore": 2.75,
    "path": "/boc/january-2027/",
    "page": "https://interestratedecision.com/boc/january-2027/",
    "odds": {
-    "hike": 0.594,
-    "hold": 0.403,
-    "cut": 0.002
+    "hike": 0.618,
+    "hold": 0.381,
+    "cut": 0.001
    },
    "following": "2027-03-17T13:45:00.000Z"
   },
@@ -237,7 +217,7 @@
    "path": "/fed/january-2027/",
    "page": "https://interestratedecision.com/fed/january-2027/",
    "odds": {
-    "hike": 0.486,
+    "hike": 0.487,
     "hold": 0.512,
     "cut": 0.002
    },
@@ -257,8 +237,8 @@
    "path": "/riksbank/february-2027/",
    "page": "https://interestratedecision.com/riksbank/february-2027/",
    "odds": {
-    "hike": 0.437,
-    "hold": 0.558,
+    "hike": 0.439,
+    "hold": 0.556,
     "cut": 0.005
    },
    "following": "2027-03-24T08:30:00.000Z"
@@ -277,8 +257,8 @@
    "path": "/boe/february-2027/",
    "page": "https://interestratedecision.com/boe/february-2027/",
    "odds": {
-    "hike": 0.565,
-    "hold": 0.43,
+    "hike": 0.567,
+    "hold": 0.429,
     "cut": 0.004
    },
    "following": "2027-03-18T11:00:00.000Z"
@@ -298,7 +278,7 @@
    "page": "https://interestratedecision.com/ecb/february-2027/",
    "odds": {
     "hike": 0.329,
-    "hold": 0.661,
+    "hold": 0.66,
     "cut": 0.011
    },
    "following": "2027-03-18T13:15:00.000Z"
@@ -337,12 +317,14 @@
    "path": "/rbnz/february-2027/",
    "page": "https://interestratedecision.com/rbnz/february-2027/",
    "odds": {
-    "hike": 0.723,
-    "hold": 0.276,
+    "hike": 0.724,
+    "hold": 0.275,
     "cut": 0.001
    },
    "following": "2027-03-17T01:00:00.000Z"
   }
  ],
- "justDecided": []
+ "justDecided": [
+  "/boc/december-2026/"
+ ]
 }

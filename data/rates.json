@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T10:18:36.556Z",
+ "asOf": "2026-12-09T18:19:13.277Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "rates": [
@@ -48,9 +48,9 @@
    "bank": "boc",
    "name": "Bank of Canada",
    "rateName": "overnight rate target",
-   "rate": 2.5,
-   "lastChange": "2026-10-28T13:45:00.000Z",
-   "nextDecision": "2026-12-09T14:45:00.000Z",
+   "rate": 2.75,
+   "lastChange": "2026-12-09T14:45:00.000Z",
+   "nextDecision": "2027-01-27T14:45:00.000Z",
    "page": "https://interestratedecision.com/boc/",
    "history": "https://interestratedecision.com/boc/rate-history.csv"
   },
