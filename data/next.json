@@ -1,48 +1,8 @@
 {
- "asOf": "2026-12-09T18:19:13.277Z",
+ "asOf": "2026-12-13T02:24:15.942Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
-  {
-   "bank": "fed",
-   "name": "Federal Reserve",
-   "short": "Fed",
-   "rateName": "federal funds rate",
-   "range": true,
-   "t": "2026-12-09T19:00:00.000Z",
-   "tentative": false,
-   "pressConference": "2026-12-09T19:30:00Z",
-   "projections": true,
-   "rateBefore": 4,
-   "path": "/fed/december-2026/",
-   "page": "https://interestratedecision.com/fed/december-2026/",
-   "odds": {
-    "hike": 0.977,
-    "hold": 0.022,
-    "cut": 0.001
-   },
-   "following": "2027-01-27T19:00:00.000Z"
-  },
-  {
-   "bank": "snb",
-   "name": "Swiss National Bank",
-   "short": "SNB",
-   "rateName": "SNB policy rate",
-   "range": false,
-   "t": "2026-12-10T08:30:00.000Z",
-   "tentative": false,
-   "pressConference": "2026-12-10T09:00:00Z",
-   "projections": false,
-   "rateBefore": 0,
-   "path": "/snb/december-2026/",
-   "page": "https://interestratedecision.com/snb/december-2026/",
-   "odds": {
-    "hike": 0.018,
-    "hold": 0.963,
-    "cut": 0.019
-   },
-   "following": "2027-03-18T08:30:00.000Z"
-  },
   {
    "bank": "riksbank",
    "name": "Sveriges Riksbank",
@@ -77,8 +37,8 @@
    "path": "/norges/december-2026/",
    "page": "https://interestratedecision.com/norges/december-2026/",
    "odds": {
-    "hike": 0.384,
-    "hold": 0.61,
+    "hike": 0.387,
+    "hold": 0.607,
     "cut": 0.006
    },
    "following": "2027-01-21T09:00:00.000Z"
@@ -117,9 +77,9 @@
    "path": "/ecb/december-2026/",
    "page": "https://interestratedecision.com/ecb/december-2026/",
    "odds": {
-    "hike": 0.244,
-    "hold": 0.747,
-    "cut": 0.008
+    "hike": 0.967,
+    "hold": 0.031,
+    "cut": 0.002
    },
    "following": "2027-02-04T13:15:00.000Z"
   },
@@ -137,8 +97,8 @@
    "path": "/boj/december-2026/",
    "page": "https://interestratedecision.com/boj/december-2026/",
    "odds": {
-    "hike": 0.244,
-    "hold": 0.747,
+    "hike": 0.249,
+    "hold": 0.743,
     "cut": 0.008
    },
    "following": "2027-01-22T03:00:00.000Z"
@@ -157,8 +117,8 @@
    "path": "/norges/january-2027/",
    "page": "https://interestratedecision.com/norges/january-2027/",
    "odds": {
-    "hike": 0.417,
-    "hold": 0.577,
+    "hike": 0.419,
+    "hold": 0.575,
     "cut": 0.007
    },
    "following": "2027-03-18T09:00:00.000Z"
@@ -177,8 +137,8 @@
    "path": "/boj/january-2027/",
    "page": "https://interestratedecision.com/boj/january-2027/",
    "odds": {
-    "hike": 0.28,
-    "hold": 0.71,
+    "hike": 0.284,
+    "hold": 0.707,
     "cut": 0.01
    },
    "following": "2027-03-18T03:00:00.000Z"
@@ -213,13 +173,13 @@
    "tentative": false,
    "pressConference": "2027-01-27T19:30:00Z",
    "projections": false,
-   "rateBefore": 4,
+   "rateBefore": 4.25,
    "path": "/fed/january-2027/",
    "page": "https://interestratedecision.com/fed/january-2027/",
    "odds": {
-    "hike": 0.487,
-    "hold": 0.512,
-    "cut": 0.002
+    "hike": 0.49,
+    "hold": 0.509,
+    "cut": 0.001
    },
    "following": "2027-03-17T18:00:00.000Z"
   },
@@ -237,8 +197,8 @@
    "path": "/riksbank/february-2027/",
    "page": "https://interestratedecision.com/riksbank/february-2027/",
    "odds": {
-    "hike": 0.439,
-    "hold": 0.556,
+    "hike": 0.44,
+    "hold": 0.555,
     "cut": 0.005
    },
    "following": "2027-03-24T08:30:00.000Z"
@@ -257,8 +217,8 @@
    "path": "/boe/february-2027/",
    "page": "https://interestratedecision.com/boe/february-2027/",
    "odds": {
-    "hike": 0.567,
-    "hold": 0.429,
+    "hike": 0.568,
+    "hold": 0.428,
     "cut": 0.004
    },
    "following": "2027-03-18T11:00:00.000Z"
@@ -277,9 +237,9 @@
    "path": "/ecb/february-2027/",
    "page": "https://interestratedecision.com/ecb/february-2027/",
    "odds": {
-    "hike": 0.329,
-    "hold": 0.66,
-    "cut": 0.011
+    "hike": 0.587,
+    "hold": 0.411,
+    "cut": 0.002
    },
    "following": "2027-03-18T13:15:00.000Z"
   },
@@ -297,8 +257,8 @@
    "path": "/rba/february-2027/",
    "page": "https://interestratedecision.com/rba/february-2027/",
    "odds": {
-    "hike": 0.236,
-    "hold": 0.757,
+    "hike": 0.239,
+    "hold": 0.754,
     "cut": 0.007
    },
    "following": "2027-03-23T03:30:00.000Z"
@@ -322,9 +282,27 @@
     "cut": 0.001
    },
    "following": "2027-03-17T01:00:00.000Z"
+  },
+  {
+   "bank": "snb",
+   "name": "Swiss National Bank",
+   "short": "SNB",
+   "rateName": "SNB policy rate",
+   "range": false,
+   "t": "2027-03-18T08:30:00.000Z",
+   "tentative": false,
+   "pressConference": "2027-03-18T09:00:00Z",
+   "projections": false,
+   "rateBefore": 0,
+   "path": "/snb/march-2027/",
+   "page": "https://interestratedecision.com/snb/march-2027/",
+   "odds": {
+    "hike": 0.03,
+    "hold": 0.923,
+    "cut": 0.047
+   },
+   "following": "2027-06-24T07:30:00.000Z"
   }
  ],
- "justDecided": [
-  "/boc/december-2026/"
- ]
+ "justDecided": []
 }

@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-09T18:19:13.277Z",
+ "asOf": "2026-12-13T02:24:15.942Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "rates": [
@@ -7,10 +7,10 @@
    "bank": "fed",
    "name": "Federal Reserve",
    "rateName": "federal funds rate (target range)",
-   "rate": 4,
-   "rangeLow": 3.75,
-   "lastChange": "2026-09-16T18:00:00.000Z",
-   "nextDecision": "2026-12-09T19:00:00.000Z",
+   "rate": 4.25,
+   "rangeLow": 4,
+   "lastChange": "2026-12-09T19:00:00.000Z",
+   "nextDecision": "2027-01-27T19:00:00.000Z",
    "page": "https://interestratedecision.com/fed/",
    "history": "https://interestratedecision.com/fed/rate-history.csv"
   },
@@ -80,7 +80,7 @@
    "rateName": "SNB policy rate",
    "rate": 0,
    "lastChange": "2025-06-19T07:30:00.000Z",
-   "nextDecision": "2026-12-10T08:30:00.000Z",
+   "nextDecision": "2027-03-18T08:30:00.000Z",
    "page": "https://interestratedecision.com/snb/",
    "history": "https://interestratedecision.com/snb/rate-history.csv"
   },
