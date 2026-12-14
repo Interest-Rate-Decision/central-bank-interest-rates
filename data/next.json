@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-13T02:24:15.942Z",
+ "asOf": "2026-12-14T12:26:00.649Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
@@ -57,8 +57,8 @@
    "path": "/boe/december-2026/",
    "page": "https://interestratedecision.com/boe/december-2026/",
    "odds": {
-    "hike": 0.72,
-    "hold": 0.279,
+    "hike": 0.94,
+    "hold": 0.059,
     "cut": 0.001
    },
    "following": "2027-02-04T12:00:00.000Z"
@@ -97,9 +97,9 @@
    "path": "/boj/december-2026/",
    "page": "https://interestratedecision.com/boj/december-2026/",
    "odds": {
-    "hike": 0.249,
-    "hold": 0.743,
-    "cut": 0.008
+    "hike": 0.956,
+    "hold": 0.042,
+    "cut": 0.002
    },
    "following": "2027-01-22T03:00:00.000Z"
   },
@@ -137,9 +137,9 @@
    "path": "/boj/january-2027/",
    "page": "https://interestratedecision.com/boj/january-2027/",
    "odds": {
-    "hike": 0.284,
-    "hold": 0.707,
-    "cut": 0.01
+    "hike": 0.39,
+    "hold": 0.606,
+    "cut": 0.003
    },
    "following": "2027-03-18T03:00:00.000Z"
   },
@@ -217,9 +217,9 @@
    "path": "/boe/february-2027/",
    "page": "https://interestratedecision.com/boe/february-2027/",
    "odds": {
-    "hike": 0.568,
-    "hold": 0.428,
-    "cut": 0.004
+    "hike": 0.687,
+    "hold": 0.311,
+    "cut": 0.002
    },
    "following": "2027-03-18T11:00:00.000Z"
   },
