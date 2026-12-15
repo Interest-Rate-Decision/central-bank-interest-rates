@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-14T12:26:00.649Z",
+ "asOf": "2026-12-15T12:25:05.350Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "decisions": [
@@ -17,9 +17,9 @@
    "path": "/riksbank/december-2026/",
    "page": "https://interestratedecision.com/riksbank/december-2026/",
    "odds": {
-    "hike": 0.615,
-    "hold": 0.383,
-    "cut": 0.002
+    "hike": 0.023,
+    "hold": 0.952,
+    "cut": 0.025
    },
    "following": "2027-02-03T08:30:00.000Z"
   },
@@ -37,9 +37,9 @@
    "path": "/norges/december-2026/",
    "page": "https://interestratedecision.com/norges/december-2026/",
    "odds": {
-    "hike": 0.387,
-    "hold": 0.607,
-    "cut": 0.006
+    "hike": 0.036,
+    "hold": 0.91,
+    "cut": 0.054
    },
    "following": "2027-01-21T09:00:00.000Z"
   },
@@ -117,9 +117,9 @@
    "path": "/norges/january-2027/",
    "page": "https://interestratedecision.com/norges/january-2027/",
    "odds": {
-    "hike": 0.419,
-    "hold": 0.575,
-    "cut": 0.007
+    "hike": 0.369,
+    "hold": 0.603,
+    "cut": 0.028
    },
    "following": "2027-03-18T09:00:00.000Z"
   },
@@ -197,9 +197,9 @@
    "path": "/riksbank/february-2027/",
    "page": "https://interestratedecision.com/riksbank/february-2027/",
    "odds": {
-    "hike": 0.44,
-    "hold": 0.555,
-    "cut": 0.005
+    "hike": 0.167,
+    "hold": 0.816,
+    "cut": 0.017
    },
    "following": "2027-03-24T08:30:00.000Z"
   },
