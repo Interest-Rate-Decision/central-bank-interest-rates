@@ -1,5 +1,5 @@
 {
- "asOf": "2026-12-16T20:14:52.363Z",
+ "asOf": "2026-12-19T22:11:58.849Z",
  "source": "https://interestratedecision.com/about/",
  "licence": "Free to reuse with a link to https://interestratedecision.com",
  "rates": [
@@ -18,9 +18,9 @@
    "bank": "ecb",
    "name": "European Central Bank",
    "rateName": "deposit facility rate",
-   "rate": 2.5,
-   "lastChange": "2026-09-10T12:15:00.000Z",
-   "nextDecision": "2026-12-17T13:15:00.000Z",
+   "rate": 2.75,
+   "lastChange": "2026-12-17T13:15:00.000Z",
+   "nextDecision": "2027-02-04T13:15:00.000Z",
    "page": "https://interestratedecision.com/ecb/",
    "history": "https://interestratedecision.com/ecb/rate-history.csv"
   },
@@ -30,7 +30,7 @@
    "rateName": "Bank Rate",
    "rate": 4,
    "lastChange": "2026-11-05T12:00:00.000Z",
-   "nextDecision": "2026-12-17T12:00:00.000Z",
+   "nextDecision": "2027-02-04T12:00:00.000Z",
    "page": "https://interestratedecision.com/boe/",
    "history": "https://interestratedecision.com/boe/rate-history.csv"
   },
@@ -38,9 +38,9 @@
    "bank": "boj",
    "name": "Bank of Japan",
    "rateName": "short-term policy interest rate",
-   "rate": 1.25,
-   "lastChange": "2026-09-18T02:54:26.623Z",
-   "nextDecision": "2026-12-18T03:00:00.000Z",
+   "rate": 1.5,
+   "lastChange": "2026-12-18T02:54:06.843Z",
+   "nextDecision": "2027-01-22T03:00:00.000Z",
    "page": "https://interestratedecision.com/boj/",
    "history": "https://interestratedecision.com/boj/rate-history.csv"
   },
@@ -90,7 +90,7 @@
    "rateName": "policy rate",
    "rate": 4.5,
    "lastChange": "2026-09-24T08:00:00.000Z",
-   "nextDecision": "2026-12-17T09:00:00.000Z",
+   "nextDecision": "2027-01-21T09:00:00.000Z",
    "page": "https://interestratedecision.com/norges/",
    "history": "https://interestratedecision.com/norges/rate-history.csv"
   },
